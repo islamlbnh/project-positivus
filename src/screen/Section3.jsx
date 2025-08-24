@@ -1,10 +1,10 @@
 import React from 'react'
-import Card from "../UI/Card.jsx";
+import Card from "@/common/Card.jsx";
 import services from "../assets/Serivces.js";
 
 const Section3 = () => {
     return (
-        <section className="max-w-7xl mx-auto py-10">
+        <section className="max-w-6xl mx-auto my-20">
             <div className="  grid grid-cols-1 lg:grid-cols-2 gap-10">
                 {services.map((obj, i) => (
                     <Card
