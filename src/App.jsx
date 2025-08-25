@@ -6,6 +6,7 @@ import Section3 from "@/screen/Section3.jsx";
 import Section4 from "@/screen/Section4.jsx";
 import Sction5 from "@/screen/Secction5.jsx";
 import Section6 from "@/screen/Section6.jsx";
+import Section7 from "@/screen/Section7.jsx";
 
 
 const App = () => {
@@ -19,6 +20,7 @@ const App = () => {
             <Section4 />
             <Sction5 />
             <Section6/>
+            <Section7/>
         </div>
     )
 }
