@@ -10,7 +10,7 @@ const Card = ({ header1, header2, img }) => {
         </div>
         <div className="flex gap-2 items-center mt-2 text-xl">
           <img
-            src="/src/assets/Arrow.svg"
+            src="/src/assets/svg/Arrow.svg"
             alt="arrow"
             className="rounded-full bg-[var(--dark)] p-2"
           />

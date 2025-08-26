@@ -1,26 +1,29 @@
-import React from 'react'
+import React, { useEffect } from 'react'
 import Header from "@/screen/Header.jsx";
-import Section1 from "@/screen/Section1.jsx";
-import Section2 from "@/screen/Section2.jsx";
-import Section3 from "@/screen/Section3.jsx";
-import Section4 from "@/screen/Section4.jsx";
-import Sction5 from "@/screen/Secction5.jsx";
-import Section6 from "@/screen/Section6.jsx";
-import Section7 from "@/screen/Section7.jsx";
+import Landing from "@/screen/Landing.jsx";
+import Services from "@/screen/Services.jsx";
+import OurWorking from "@/screen/OurWorking.jsx";
+import CaseStudies from "@/screen/CaseStudies.jsx";
+import Testimonials from "@/screen/Testimonials.jsx";
+import Contact from "@/screen/Contact.jsx";
+import Ad from "@/screen/Ad.jsx";
+import Footer from "@/screen/Footer.jsx";
 
 
 const App = () => {
-    return (
 
+
+    return (
         <div className="w-full bg-white">
             <Header/>
-            <Section1/>
-            <Section2 />
-            <Section3 />
-            <Section4 />
-            <Sction5 />
-            <Section6/>
-            <Section7/>
+            <Landing/>
+            <Services />
+            <OurWorking />
+            <Ad />
+            {/*<CaseStudies/>*/}
+            <Testimonials/>
+            <Contact />
+            <Footer/>
         </div>
     )
 }

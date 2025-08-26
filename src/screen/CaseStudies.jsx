@@ -1,6 +1,5 @@
-import React from 'react'
 
-const Section6 = () => {
+const CaseStudies = () => {
     return (
         <div className=" my-20 max-w-6xl md:mx-auto mx-4">
             <div className="flex max-w-6xl mx-auto  gap-10  " >
@@ -17,4 +16,4 @@ const Section6 = () => {
         </div>
     )
 }
-export default Section6
+export default CaseStudies

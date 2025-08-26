@@ -7,7 +7,7 @@ const services = [
     {
         header1: "Social Media",
         header2: "Marketing",
-        img: "/tokyo-selecting-a-value-in-the-browser-window.jpg",
+        img: "/7.jpg",
     },
     {
         header1: "Content",

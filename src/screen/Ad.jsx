@@ -1,6 +1,5 @@
-import React from 'react'
 
-const Secction5 = () => {
+const Ad = () => {
     return (
         <div className="container max-w-6xl mx-auto my-20">
             <div className="mx-4 bg-[var(--grey)] rounded-2xl flex  md:flex-row flex-col md:items-center items-start   gap-x-6">
@@ -10,11 +9,11 @@ const Secction5 = () => {
                     <button className="button bg-[var(--dark)})] text-white flex-none">Get your free proposal</button>
                 </div>
                 <div className="max-w-xl md:max-w-md mt-6 md:mt-0 mx-auto">
-                    <img src="/public/Frame.svg" className="mx-auto bg-[var(--grey)] "  alt="photo"/>
+                    <img src="/src/assets/svg/Frame.svg" className="mx-auto bg-[var(--grey)] " alt="photo"/>
 
                 </div>
             </div>
         </div>
     )
 }
-export default Secction5
+export default Ad

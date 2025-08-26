@@ -1,6 +1,5 @@
-import React from 'react'
 
-const Section1 = () => {
+const Landing = () => {
     return (
         <>
         <section className="max-w-6xl mx-auto py-10 flex flex-col md:flex-row items-center justify-between">
@@ -18,15 +17,15 @@ const Section1 = () => {
             </div>
             <div className="mx-4">
 
-                <img src="/public/Illustration.jpg"/>
+                <img src="/Illustration.jpg"/>
             </div>
 
         </section>
         <div className="max-w-6xl mx-auto flex items-center justify-between">
-            <img src="/public/Logotypes.svg"/>
+            <img src="/src/assets/svg/Logotypes.svg"/>
         </div>
         </>
 
     )
 }
-export default Section1
+export default Landing

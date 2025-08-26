@@ -48,14 +48,14 @@ function AccordionTrigger({ className, children, ...props }) {
                 <div className="transition-transform">
                     {clicked ?
                         <img
-                            src="/src/assets/propertyPlus.svg"
+                            src="/src/assets/svg/PropertyPlus.svg"
                             alt="plus"
                             className="data-[state=open]:hidden"
                         />
 
                         :
                     <img
-                        src="/src/assets/propertyMinus.svg"
+                        src="/src/assets/svg/PropertyMinus.svg"
                         alt="minus"
                         className=" data-[state=open]:block"
                     />
